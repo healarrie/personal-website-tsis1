@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Batyr Zaken — Information Systems student at KBTU, software & game developer.">
+  <title>Batyr Zaken | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="Home">BZ<span class="accent">.</span></a>
+
+      <button class="burger-btn" id="burgerBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#interests" data-i18n="nav.interests">Interests &amp; Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" data-lang="kk">ҚАЗ</button>
+        <button type="button" class="lang-btn" data-lang="ru">РУС</button>
+        <button type="button" class="lang-btn active" data-lang="en">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <p class="eyebrow" data-i18n="hero.greeting">Hello, I'm</p>
+        <h1 data-i18n="hero.name">Batyr Zaken</h1>
+        <p class="subtitle" data-i18n="hero.subtitle">Information Systems Student at KBTU · Software &amp; Game Developer</p>
+        <p class="hero-bio" data-i18n="hero.bio">
+          Building reliable web applications, interactive 3D worlds, and clean engineering solutions in Almaty.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">View Projects</a>
+          <a href="#contact" class="btn btn-outline" data-i18n="hero.ctaContact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 data-i18n="about.title">About Me</h2>
+        <p data-i18n="about.text">
+          I am an undergraduate student majoring in Information Systems at Kazakh-British Technical University (KBTU). Alongside my academic studies in software engineering, databases, and networking, I work as a barista and build full-stack web applications and 3D games.
+        </p>
+      </div>
+    </section>
+
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 data-i18n="edu.title">Education &amp; Completed Subjects</h2>
+        <div class="grid-2">
+          <article class="card">
+            <span class="badge" data-i18n="edu.kbtuPeriod">2024 – Present</span>
+            <h3 data-i18n="edu.kbtuName">Kazakh-British Technical University (KBTU)</h3>
+            <p class="muted" data-i18n="edu.kbtuMajor">B.Sc. in Information Systems · Almaty, Kazakhstan</p>
+            <p data-i18n="edu.kbtuDesc">Focusing on Software Engineering, Object-Oriented Programming, Web Development, Algorithms, and Computer Networks.</p>
+          </article>
+
+          <article class="card">
+            <span class="badge" data-i18n="edu.schoolPeriod">Graduated</span>
+            <h3 data-i18n="edu.schoolName">Specialized Physics &amp; Mathematics Lyceum #178</h3>
+            <p class="muted" data-i18n="edu.schoolCity">Almaty, Kazakhstan</p>
+            <p data-i18n="edu.schoolDesc">Advanced curriculum in mathematics, physics, and analytical problem-solving.</p>
+          </article>
+        </div>
+
+        <div class="subjects-box">
+          <h3 data-i18n="edu.subjectsTitle">Key Completed Subjects &amp; Certifications</h3>
+          <ul class="tag-list">
+            <li data-i18n="edu.subj1">Object-Oriented Programming (Java)</li>
+            <li data-i18n="edu.subj2">Full-Stack Web Development (Angular &amp; Django)</li>
+            <li data-i18n="edu.subj3">Software Engineering &amp; Testing</li>
+            <li data-i18n="edu.subj4">Cisco Networking Academy (CCNA)</li>
+            <li data-i18n="edu.subj5">Data Structures &amp; Algorithms</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 data-i18n="proj.title">Projects &amp; Engineering Portfolio</h2>
+        <div class="grid-2">
+          <article class="card project-card">
+            <h3>Smart Campus Room Availability Checker</h3>
+            <p data-i18n="proj.p1Desc">Web prototype and Python unittest validation suite designed to track university classroom availability across schedules.</p>
+            <p class="tech-stack">Python · HTML/CSS/JS · Unit Testing</p>
+            <a href="https://github.com/healarrie" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="proj.repoLink">View on GitHub →</a>
+          </article>
+
+          <article class="card project-card">
+            <h3 data-i18n="proj.p2Title">3D Platformer Game (Unreal Engine 5)</h3>
+            <p data-i18n="proj.p2Desc">Interactive 3D platformer featuring checkpoints, collectibles, shield and speed buffs, rolling hazards, HUD counters, and a multi-stage boss arena.</p>
+            <p class="tech-stack">Unreal Engine 5 · Blueprints · Game Design</p>
+            <a href="https://github.com/healarrie" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="proj.repoLink">View on GitHub →</a>
+          </article>
+
+          <article class="card project-card">
+            <h3 data-i18n="proj.p3Title">Food Ordering Web Application</h3>
+            <p data-i18n="proj.p3Desc">Single-page frontend built in Angular integrated with a Django REST Framework backend API for menu browsing and order management.</p>
+            <p class="tech-stack">Angular · TypeScript · Django REST Framework</p>
+            <a href="https://github.com/healarrie/Web-Dev" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="proj.repoLink">View on GitHub →</a>
+          </article>
+
+          <article class="card project-card">
+            <h3 data-i18n="proj.p4Title">University Management System (Java OOP)</h3>
+            <p data-i18n="proj.p4Desc">Object-oriented domain architecture modeling Students, Teachers, Employees, Managers, and research workflows.</p>
+            <p class="tech-stack">Java · OOP Design Patterns · UML</p>
+            <a href="https://github.com/healarrie" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="proj.repoLink">View on GitHub →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests" class="section section-alt">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <h2 data-i18n="int.title">Interests &amp; Extracurriculars</h2>
+            <ul class="feature-list">
+              <li data-i18n="int.item1"><strong>Game &amp; Web Development:</strong> Building interactive gameplay mechanics and responsive web interfaces.</li>
+              <li data-i18n="int.item2"><strong>Barista Craft:</strong> Working as a specialty coffee barista and experimenting with signature layered beverages.</li>
+              <li data-i18n="int.item3"><strong>Cycling:</strong> Road cycling around Almaty and participating in distance challenges.</li>
+              <li data-i18n="int.item4"><strong>Guitar:</strong> Playing acoustic and electric guitar in my free time.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 data-i18n="plans.title">Achievements &amp; Future Plans</h2>
+            <ul class="feature-list">
+              <li data-i18n="plans.ach1"><strong>Cisco CCNA Track:</strong> Completed foundational networking labs and Packet Tracer simulations.</li>
+              <li data-i18n="plans.ach2"><strong>Full-Stack &amp; Game Prototypes:</strong> Delivered end-to-end academic software and UE5 prototypes.</li>
+              <li data-i18n="plans.goal"><strong>Future Career Plan:</strong> Join an innovative technology company as a Software Engineer / IT Specialist to build scalable products and grow within a strong engineering team.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.subtitle">Feel free to reach out regarding internships, software projects, or collaboration.</p>
+
+        <div class="grid-2 contact-grid">
+          <div class="card">
+            <h3 data-i18n="contact.directTitle">Direct Links</h3>
+            <p><strong>Email:</strong> <a href="mailto:b_zaken@kbtu.kz" class="text-link">b_zaken@kbtu.kz</a></p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/healarrie" target="_blank" rel="noopener noreferrer" class="text-link">github.com/healarrie</a></p>
+            <p class="muted small" data-i18n="contact.location">Location: Almaty, Kazakhstan</p>
+          </div>
+
+          <form id="contactForm" class="card contact-form" novalidate>
+            <div class="form-group">
+              <label for="senderName" data-i18n="contact.labelName">Your Name</label>
+              <input type="text" id="senderName" name="senderName" required maxlength="80">
+            </div>
+            <div class="form-group">
+              <label for="senderEmail" data-i18n="contact.labelEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="senderEmail" required maxlength="120">
+            </div>
+            <div class="form-group">
+              <label for="senderMessage" data-i18n="contact.labelMsg">Message</label>
+              <textarea id="senderMessage" name="senderMessage" rows="3" required maxlength="500"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" data-i18n="contact.sendBtn">Send Message</button>
+            <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.privacy">
+        Privacy Notice: This portfolio collects no personal tracking cookies and does not store contact form submissions on any external server. Only publicly safe academic and professional details are published.
+      </p>
+      <p class="muted small">© 2026 Batyr Zaken · KBTU Information Systems</p>
+    </div>
+  </footer>
+
+  <script src="translations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
