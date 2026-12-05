@@ -1,0 +1,20 @@
+@startuml
+left to right direction
+actor "Visitor (Recruiter / Instructor)" as Visitor
+
+rectangle "Personal Portfolio Website (24b031806.freedev.app)" {
+  usecase "Switch Language (KZ / RU / EN)" as UC1
+  usecase "View Education & Lyceum #178 / KBTU Info" as UC2
+  usecase "Explore Academic & Game Dev Projects" as UC3
+  usecase "View Hobbies, Achievements & Career Plans" as UC4
+  usecase "Submit Contact Inquiry" as UC5
+  usecase "Read Privacy Statement" as UC6
+}
+
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC5
+Visitor --> UC6
+@enduml

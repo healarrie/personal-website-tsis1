@@ -1,0 +1,26 @@
+@startuml
+package "Client Browser (Desktop / Mobile)" {
+  [index.html\n(Semantic Structure)] as HTML
+  [style.css\n(Responsive Layout & Theme)] as CSS
+  [app.js\n(Navigation, i18n Engine, Form Validation)] as JS
+  [translations.js\n(KZ / RU / EN Dictionary)] as I18N
+  database "Browser localStorage" as LS
+}
+
+cloud "InfinityFree Hosting (HTTPS)" {
+  folder "htdocs/" {
+    [Static Web Assets] as Assets
+  }
+}
+
+cloud "External Links" {
+  [GitHub Profile (healarrie)] as GH
+}
+
+Assets --> HTML : Served via HTTPS
+HTML --> CSS : Styles
+HTML --> JS : DOM Events
+JS --> I18N : Fetches strings by key
+JS <--> LS : Saves/Reads preferred language
+HTML --> GH : External navigation
+@enduml
